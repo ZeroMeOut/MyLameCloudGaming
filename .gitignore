@@ -1,0 +1,24 @@
+# Virtual environment (uv)
+.venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+
+# Editor / OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,8 @@
+# Ignore everything, then allow only what the image needs
+*
+!pyproject.toml
+!uv.lock
+!server
+**/__pycache__
+**/*.pyc
+**/.env
