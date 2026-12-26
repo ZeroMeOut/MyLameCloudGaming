@@ -22,3 +22,7 @@ dist/
 .idea/
 *.swp
 .DS_Store
+
+server/auto.crt
+server/auto.key
+mediamtx/*
